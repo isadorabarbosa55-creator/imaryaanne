@@ -15,12 +15,13 @@ const Header = () => {
   }, []);
 
   const navLinks = [
-    { href: "#home", label: "Início" },
-    { href: "#sobre", label: "Sobre" },
-    { href: "#servicos", label: "Serviços" },
-    { href: "#portfolio", label: "Conteúdo" },
-    { href: "#depoimentos", label: "Depoimentos" },
-    { href: "#contato", label: "Contato" },
+    { href: "/#home", label: "Início" },
+    { href: "/#sobre", label: "Sobre" },
+    { href: "/#servicos", label: "Serviços" },
+    { href: "/saude-mental", label: "Saúde Mental" },
+    { href: "/#portfolio", label: "Conteúdo" },
+    { href: "/#depoimentos", label: "Depoimentos" },
+    { href: "/#contato", label: "Contato" },
   ];
 
   return (
